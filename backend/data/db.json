@@ -1,0 +1,75 @@
+{
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "Production Environment",
+      "description": "Main production workloads"
+    },
+    {
+      "id": "proj-2",
+      "name": "Development Environment",
+      "description": "Development and testing workloads"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c-1",
+      "name": "production-cluster",
+      "projectId": "proj-1",
+      "region": "us-east-1",
+      "version": "1.28.0",
+      "nodeCount": 17,
+      "status": "running",
+      "labels": {
+        "environment": "production",
+        "team": "platform"
+      },
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2025-12-29T09:36:44.130Z"
+    },
+    {
+      "id": "c-2",
+      "name": "staging-cluster",
+      "projectId": "proj-1",
+      "region": "us-west-2",
+      "version": "1.27.3",
+      "nodeCount": 3,
+      "status": "running",
+      "labels": {
+        "environment": "staging",
+        "team": "development"
+      },
+      "createdAt": "2024-01-20T14:30:00Z",
+      "updatedAt": "2024-01-20T14:30:00Z"
+    },
+    {
+      "id": "c-3",
+      "name": "dev-cluster",
+      "projectId": "proj-2",
+      "region": "eu-central-1",
+      "version": "1.28.0",
+      "nodeCount": 2,
+      "status": "running",
+      "labels": {
+        "environment": "development",
+        "team": "development"
+      },
+      "createdAt": "2024-02-01T09:15:00Z",
+      "updatedAt": "2025-12-29T10:32:52.884Z"
+    },
+    {
+      "id": "c-4ac53934-624e-4d47-8233-0f3efead177f",
+      "projectId": "proj-1",
+      "name": "Test Cluster",
+      "region": "us-west-1",
+      "version": "1.28.0",
+      "nodeCount": 5,
+      "status": "running",
+      "labels": {
+        "environment": "production"
+      },
+      "createdAt": "2025-12-29T09:37:08.902Z",
+      "updatedAt": "2025-12-29T10:33:02.943Z"
+    }
+  ]
+}
